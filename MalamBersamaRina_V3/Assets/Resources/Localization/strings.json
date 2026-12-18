@@ -1,0 +1,339 @@
+{
+ "entries": [
+  {
+   "key": "menu_play",
+   "id": "Mulai Permainan",
+   "en": "Play"
+  },
+  {
+   "key": "menu_howto",
+   "id": "Cara Bermain",
+   "en": "How to Play"
+  },
+  {
+   "key": "menu_settings",
+   "id": "Pengaturan",
+   "en": "Settings"
+  },
+  {
+   "key": "menu_language",
+   "id": "Bahasa",
+   "en": "Language"
+  },
+  {
+   "key": "menu_credits",
+   "id": "Kredit",
+   "en": "Credits"
+  },
+  {
+   "key": "menu_quit",
+   "id": "Keluar",
+   "en": "Quit"
+  },
+  {
+   "key": "lang_name",
+   "id": "Indonesia",
+   "en": "English"
+  },
+  {
+   "key": "settings_sens",
+   "id": "Sensitivitas Kamera",
+   "en": "Camera Sensitivity"
+  },
+  {
+   "key": "settings_volume",
+   "id": "Volume Suara",
+   "en": "Sound Volume"
+  },
+  {
+   "key": "back",
+   "id": "Kembali",
+   "en": "Back"
+  },
+  {
+   "key": "howto_title",
+   "id": "Cara Bermain",
+   "en": "How to Play"
+  },
+  {
+   "key": "howto_text",
+   "id": "• Kamu terkunci di dalam rumah. Pintu utama punya empat gembok: Biru, Merah, Ungu, dan Kuning.\n• Buka laci dengan tombol AKSI untuk mencari empat kunci. Letak kunci diacak setiap permainan baru.\n• Arahkan kamera ke gembok yang warnanya sama dengan kunci yang kamu bawa lalu tekan AKSI.\n• Area di dalam pintu utama adalah ZONA AMAN. Rina tidak bisa masuk dan tidak bisa menyerangmu di sana.\n• Kamu punya 3 nyawa. Jika tertangkap, semua kunci yang kamu bawa jatuh di tempat itu. Ambil kembali dengan AKSI.\n• Berlari dan melompat menimbulkan suara yang menarik Rina. Jongkok membuatmu lebih senyap. Kamu bisa bersembunyi di lemari.\n• Buka keempat gembok, buka pintu, lalu kabur!",
+   "en": "• You are locked inside the house. The main door has four padlocks: Blue, Red, Purple and Yellow.\n• Open drawers with the ACTION button to find the four keys. Key locations are shuffled every new game.\n• Aim the camera at the padlock that matches the key you carry, then press ACTION.\n• The area just inside the main door is the SAFE ZONE. Rina cannot enter or attack you there.\n• You have 3 lives. If you are caught, every key you carry drops where you were caught. Pick them up again with ACTION.\n• Running and jumping make noise that attracts Rina. Crouching keeps you quieter. You can hide in wardrobes.\n• Unlock all four padlocks, open the door and escape!"
+  },
+  {
+   "key": "credits_title",
+   "id": "Kredit",
+   "en": "Credits"
+  },
+  {
+   "key": "credits_text",
+   "id": "MALAM BERSAMA RINA V3\nDikembangkan oleh MR. REZ STUDIO\nEngine: Unity",
+   "en": "MALAM BERSAMA RINA V3\nDeveloped by MR. REZ STUDIO\nEngine: Unity"
+  },
+  {
+   "key": "hud_lives",
+   "id": "NYAWA",
+   "en": "LIVES"
+  },
+  {
+   "key": "hud_keys",
+   "id": "KUNCI",
+   "en": "KEYS"
+  },
+  {
+   "key": "hud_padlocks",
+   "id": "GEMBOK",
+   "en": "PADLOCKS"
+  },
+  {
+   "key": "obj_find_keys",
+   "id": "Temukan empat kunci di dalam laci",
+   "en": "Find the four keys inside the drawers"
+  },
+  {
+   "key": "obj_unlock",
+   "id": "Buka keempat gembok di pintu utama",
+   "en": "Unlock all four padlocks on the main door"
+  },
+  {
+   "key": "obj_open_door",
+   "id": "Buka pintu utama dan kabur!",
+   "en": "Open the main door and escape!"
+  },
+  {
+   "key": "prompt_open_drawer",
+   "id": "Buka Laci",
+   "en": "Open Drawer"
+  },
+  {
+   "key": "prompt_close_drawer",
+   "id": "Tutup Laci",
+   "en": "Close Drawer"
+  },
+  {
+   "key": "prompt_take_key",
+   "id": "Ambil Kunci {0}",
+   "en": "Take {0} Key"
+  },
+  {
+   "key": "toast_drawer_empty",
+   "id": "Laci kosong",
+   "en": "The drawer is empty"
+  },
+  {
+   "key": "toast_key_found",
+   "id": "Kamu mendapat Kunci {0}",
+   "en": "You got the {0} Key"
+  },
+  {
+   "key": "unlock_padlock",
+   "id": "BUKA GEMBOK",
+   "en": "UNLOCK PADLOCK"
+  },
+  {
+   "key": "prompt_padlock_locked",
+   "id": "Gembok {0} (terkunci)",
+   "en": "{0} Padlock (locked)"
+  },
+  {
+   "key": "toast_key_mismatch",
+   "id": "Kunci tidak sesuai",
+   "en": "This key does not match"
+  },
+  {
+   "key": "toast_need_key",
+   "id": "Butuh Kunci {0}",
+   "en": "You need the {0} Key"
+  },
+  {
+   "key": "toast_unlocked",
+   "id": "Gembok {0} terbuka ({1}/4)",
+   "en": "{0} padlock unlocked ({1}/4)"
+  },
+  {
+   "key": "prompt_door_locked",
+   "id": "Pintu terkunci",
+   "en": "The door is locked"
+  },
+  {
+   "key": "prompt_open_door",
+   "id": "Buka Pintu",
+   "en": "Open Door"
+  },
+  {
+   "key": "prompt_hide",
+   "id": "Bersembunyi",
+   "en": "Hide"
+  },
+  {
+   "key": "prompt_leave_hide",
+   "id": "Keluar dari Persembunyian",
+   "en": "Leave Hiding Spot"
+  },
+  {
+   "key": "toast_safe_zone",
+   "id": "Zona Aman",
+   "en": "Safe Zone"
+  },
+  {
+   "key": "toast_keys_dropped",
+   "id": "Kunci yang kamu bawa jatuh di tempat kamu tertangkap!",
+   "en": "The keys you carried dropped where you were caught!"
+  },
+  {
+   "key": "toast_out_of_bounds",
+   "id": "Pintu masih terkunci",
+   "en": "The door is still locked"
+  },
+  {
+   "key": "color_blue",
+   "id": "Biru",
+   "en": "Blue"
+  },
+  {
+   "key": "color_red",
+   "id": "Merah",
+   "en": "Red"
+  },
+  {
+   "key": "color_purple",
+   "id": "Ungu",
+   "en": "Purple"
+  },
+  {
+   "key": "color_yellow",
+   "id": "Kuning",
+   "en": "Yellow"
+  },
+  {
+   "key": "inv_title",
+   "id": "Inventaris",
+   "en": "Inventory"
+  },
+  {
+   "key": "inv_status_hidden",
+   "id": "Belum ditemukan",
+   "en": "Not found yet"
+  },
+  {
+   "key": "inv_status_held",
+   "id": "Dibawa",
+   "en": "Carrying"
+  },
+  {
+   "key": "inv_status_dropped",
+   "id": "Jatuh di tempat kamu tertangkap",
+   "en": "Dropped where you were caught"
+  },
+  {
+   "key": "inv_status_used",
+   "id": "Sudah dipakai",
+   "en": "Used"
+  },
+  {
+   "key": "inv_info_key",
+   "id": "Kunci {0}. Membuka gembok {1} pada pintu utama.",
+   "en": "{0} Key. Opens the {1} padlock on the main door."
+  },
+  {
+   "key": "inv_hint",
+   "id": "Ketuk slot untuk melihat informasi",
+   "en": "Tap a slot for details"
+  },
+  {
+   "key": "inv_close",
+   "id": "Tutup",
+   "en": "Close"
+  },
+  {
+   "key": "caught_title",
+   "id": "Kamu Tertangkap",
+   "en": "You Were Caught"
+  },
+  {
+   "key": "caught_lives_left",
+   "id": "Sisa nyawa: {0}",
+   "en": "Lives left: {0}"
+  },
+  {
+   "key": "gameover",
+   "id": "Permainan Selesai",
+   "en": "Game Over"
+  },
+  {
+   "key": "black_ending",
+   "id": "BLACK ENDING",
+   "en": "BLACK ENDING"
+  },
+  {
+   "key": "happy_ending",
+   "id": "HAPPY ENDING",
+   "en": "HAPPY ENDING"
+  },
+  {
+   "key": "escaped",
+   "id": "Kamu Berhasil Kabur",
+   "en": "You Escaped"
+  },
+  {
+   "key": "retry",
+   "id": "ULANGI (RETRY)",
+   "en": "RETRY"
+  },
+  {
+   "key": "main_menu",
+   "id": "MENU UTAMA (MAIN MENU)",
+   "en": "MAIN MENU"
+  },
+  {
+   "key": "pause_title",
+   "id": "Jeda",
+   "en": "Paused"
+  },
+  {
+   "key": "resume",
+   "id": "Lanjutkan",
+   "en": "Resume"
+  },
+  {
+   "key": "btn_action",
+   "id": "AKSI",
+   "en": "ACTION"
+  },
+  {
+   "key": "btn_run",
+   "id": "LARI",
+   "en": "RUN"
+  },
+  {
+   "key": "btn_crouch",
+   "id": "JONGKOK",
+   "en": "CROUCH"
+  },
+  {
+   "key": "btn_jump",
+   "id": "LOMPAT",
+   "en": "JUMP"
+  },
+  {
+   "key": "btn_flashlight",
+   "id": "SENTER",
+   "en": "FLASHLIGHT"
+  },
+  {
+   "key": "btn_inventory",
+   "id": "INVENTARIS",
+   "en": "INVENTORY"
+  },
+  {
+   "key": "btn_pause",
+   "id": "JEDA",
+   "en": "PAUSE"
+  },
+  {
+   "key": "version",
+   "id": "VERSI 3.0.0 | © 2026 MR.REZ STUDIO",
+   "en": "VERSION 3.0.0 | © 2026 MR.REZ STUDIO"
+  }
+ ]
+}

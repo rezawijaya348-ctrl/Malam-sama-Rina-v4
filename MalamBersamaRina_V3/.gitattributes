@@ -1,0 +1,8 @@
+* text=auto
+*.glb binary
+*.fbx binary
+*.wav binary
+*.mp3 binary
+*.png binary
+*.jpg binary
+*.prisma binary

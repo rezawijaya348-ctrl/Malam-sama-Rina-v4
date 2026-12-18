@@ -1,0 +1,81 @@
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    name: Build APK (Unity 2022.3.62f1)
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Free disk space (image Unity + Android besar)
+        uses: jlumbroso/free-disk-space@main
+        with:
+          tool-cache: false
+          android: false
+          dotnet: true
+          haskell: true
+          large-packages: false
+          docker-images: false
+          swap-storage: true
+
+      - uses: actions/checkout@v4
+
+      - name: Cek secrets lisensi Unity
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+        run: |
+          if [ -z "$UNITY_LICENSE" ] && [ -z "$UNITY_SERIAL" ]; then
+            echo "::error::Secret lisensi Unity belum diisi. Isi UNITY_LICENSE (+UNITY_EMAIL, UNITY_PASSWORD) atau UNITY_SERIAL. Lihat README.md bagian 'GitHub Actions'."
+            exit 1
+          fi
+
+      - uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-${{ hashFiles('Packages/manifest.json', 'ProjectSettings/ProjectVersion.txt') }}
+          restore-keys: Library-
+
+      - name: Build (buat scene + NavMesh + validasi + APK)
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
+        with:
+          unityVersion: 2022.3.62f1
+          targetPlatform: Android
+          buildMethod: MRezStudio.EditorTools.BuildScript.CiBuild
+          buildName: MalamBersamaRina_V3
+          androidExportType: androidPackage
+          androidTargetSdkVersion: AndroidApiLevelAuto
+          allowDirtyBuild: true
+
+      - name: Periksa APK benar-benar ada
+        run: |
+          APK=$(find build Builds -name '*.apk' 2>/dev/null | head -n 1)
+          if [ -z "$APK" ]; then echo "::error::APK tidak ditemukan. Build belum berhasil."; exit 1; fi
+          ls -lh "$APK"
+          test $(stat -c%s "$APK") -gt 10000000 || { echo "::error::APK terlalu kecil, kemungkinan rusak"; exit 1; }
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: MalamBersamaRina_V3-apk
+          path: |
+            build/**/*.apk
+            Builds/**/*.apk
+          if-no-files-found: error
+
+      - name: Upload laporan validasi
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: validation-report
+          path: Builds/ValidationReport.txt
+          if-no-files-found: ignore
